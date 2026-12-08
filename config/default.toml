@@ -1,0 +1,10 @@
+[app]
+name = "app-livive-net"
+url = "https://app.livive.net/"
+host = "0.0.0.0"
+port = 8080
+
+[loom]
+tick_rate_hz = 60
+lockstep = true
+event_log = true
